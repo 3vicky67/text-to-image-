@@ -16,4 +16,5 @@ generated image
 
 <img width="1024" height="1024" alt="cineforge-image" src="https://github.com/user-attachments/assets/3dfe254e-2ae1-4b81-bd39-2426ff03579b" />
 
-![Uploading cineforge-image8.jpeg…]()
+<img width="1024" height="1024" alt="cineforge-image8" src="https://github.com/user-attachments/assets/8ab28bd5-ef2a-4c8a-b177-7148b6d978c1" />
+
